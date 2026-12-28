@@ -10,6 +10,5 @@ desktop.ini
 .screenshots/
 
 # 编辑器
-.idea/
 .vscode/
 *.swp
