@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时与日志
+*.log
+*.tmp
+.tmp/
+.screenshots/
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
