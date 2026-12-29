@@ -10,7 +10,7 @@
 > 打包时间：2026-12-15
 > 用途：换设备、换账号后继续开发与投稿。本包自包含，不依赖原设备的任何状态。
 >
-> **2026-12-28 整理**：本项目已纳入 Git 版本管理（私有仓库 `dailyFortuneKit`）。上文第一节至第七节保留 2026-12-15 原「迁移交接包」正文作为历史记录；当前目录清单、自检命令与最新数据口径见文末「八、仓库清单与自检」。
+> **2026-12-28 整理**：本项目已纳入 Git 版本管理（私有仓库 `Daily-Fortune-Kit`）。上文第一节至第七节保留 2026-12-15 原「迁移交接包」正文作为历史记录；当前目录清单、自检命令与最新数据口径见文末「八、仓库清单与自检」。
 
 ---
 
@@ -55,7 +55,7 @@
 
 ## 四、新设备怎么接上（五步）
 
-1. **装 TRAE（CN 版）**，把 `work/index.html` 放进一个**正式文件夹**（例如 `Documents\dailyFortuneKit`），用 TRAE 打开这个文件夹。
+1. **装 TRAE（CN 版）**，把 `work/index.html` 放进一个**正式文件夹**（例如 `Documents\Daily-Fortune-Kit`），用 TRAE 打开这个文件夹。
    - 不要放在 `Trae-CN\temp_xxx` 这类临时目录里，有被清理的风险。
 2. **插件市场搜「抖音互动空间」**，点安装。
 3. 对 Agent 说：`帮我完成 mcp 配置和授权`，在弹窗里点确认，用**新的抖音账号**扫码。
@@ -69,7 +69,7 @@
 ## 五、包里有什么
 
 ```
-dailyFortuneKit/
+Daily-Fortune-Kit/
 ├── README.md          ← 你正在看的这份
 ├── work/
 │   ├── index.html              ← 作品本体，单文件，直接可用
@@ -123,7 +123,7 @@ dailyFortuneKit/
 ### 当前目录
 
 ```
-dailyFortuneKit/
+Daily-Fortune-Kit/
 ├── README.md
 ├── .gitignore / .gitattributes
 ├── work/
